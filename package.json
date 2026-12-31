@@ -1,0 +1,26 @@
+{
+  "name": "smpte-timecode-ts",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript utilities for SMPTE timecode formatting, chapter offsets, and silence-aware subtitle cue synchronization.",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.json && node --test dist/test/*.test.js"
+  },
+  "keywords": [
+    "smpte",
+    "timecode",
+    "subtitles",
+    "video",
+    "cinema",
+    "typescript"
+  ],
+  "author": "Felix Utomi <hello@felixutomi.com> (https://felixutomi.com)",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.8.0",
+    "@types/node": "^22.13.0"
+  }
+}
